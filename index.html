@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>IRON GYM — Абонементы</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Иконки Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+         Phoenix GYM
+    </div>
+
+    <nav>
+        <a href="#plans">Абонементы</a>
+        <a href="#advantages">Преимущества</a>
+        <a href="#contact">Контакты</a>
+    </nav>
+
+</header>
+
+
+<!-- ГЛАВНЫЙ ЭКРАН -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <h1>
+            СТАНЬ <span>СИЛЬНЕЕ</span>
+        </h1>
+
+        <p>
+            Тренируйся. Развивайся. Превосходи себя.
+        </p>
+
+        <button class="btn" onclick="openForm()">
+            ПОЛУЧИТЬ АБОНЕМЕНТ
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- АБОНЕМЕНТЫ -->
+
+<section id="plans">
+
+    <h2 class="title">
+        НАШИ <span>АБОНЕМЕНТЫ</span>
+    </h2>
+
+
+    <div class="plans">
+
+
+        <!-- START -->
+
+        <div class="card">
+
+            <h3>START</h3>
+
+            <div class="price">
+                299 000
+                <small>сум/мес</small>
+            </div>
+
+            <ul>
+                <li>✓ Тренажёрный зал</li>
+                <li>✓ 08:00 — 16:00</li>
+                <li>✓ Раздевалка</li>
+            </ul>
+
+            <button class="btn"
+                    onclick="openForm('START')">
+
+                КУПИТЬ
+
+            </button>
+
+        </div>
+
+
+        <!-- PRO -->
+
+        <div class="card popular">
+
+            <h3>PRO</h3>
+
+            <div class="price">
+                499 000
+                <small>сум/мес</small>
+            </div>
+
+            <ul>
+                <li>✓ Безлимитный доступ</li>
+                <li>✓ Все тренажёры</li>
+                <li>✓ Душ</li>
+                <li>✓ Консультация тренера</li>
+            </ul>
+
+            <button class="btn"
+                    onclick="openForm('PRO')">
+
+                КУПИТЬ
+
+            </button>
+
+        </div>
+
+
+        <!-- PREMIUM -->
+
+        <div class="card">
+
+            <h3>PREMIUM</h3>
+
+            <div class="price">
+                799 000
+                <small>сум/мес</small>
+            </div>
+
+            <ul>
+                <li>✓ Безлимитный доступ</li>
+                <li>✓ Персональный тренер</li>
+                <li>✓ Индивидуальная программа</li>
+                <li>✓ План питания</li>
+            </ul>
+
+            <button class="btn"
+                    onclick="openForm('PREMIUM')">
+
+                КУПИТЬ
+
+            </button>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- ПРЕИМУЩЕСТВА -->
+
+<section class="advantages" id="advantages">
+
+    <h2 class="title">
+        ПОЧЕМУ <span> Phoenix GYM?</span>
+    </h2>
+
+
+    <div class="adv-grid">
+
+
+        <div class="adv">
+
+            <div class="icon">
+                🏋️
+            </div>
+
+            <h3>
+                Современный зал
+            </h3>
+
+            <p>
+                Новое оборудование
+                для эффективных тренировок.
+            </p>
+
+        </div>
+
+
+        <div class="adv">
+
+            <div class="icon">
+                🔥
+            </div>
+
+            <h3>
+                Мотивация
+            </h3>
+
+            <p>
+                Атмосфера, которая
+                заставляет двигаться вперёд.
+            </p>
+
+        </div>
+
+
+        <div class="adv">
+
+            <div class="icon">
+                👨‍🏫
+            </div>
+
+            <h3>
+                Тренеры
+            </h3>
+
+            <p>
+                Опытные специалисты
+                помогут тренироваться правильно.
+            </p>
+
+        </div>
+
+
+        <div class="adv">
+
+            <div class="icon">
+                ⏰
+            </div>
+
+            <h3>
+                Удобный график
+            </h3>
+
+            <p>
+                Выбирай удобное время
+                для тренировок.
+            </p>
+
+        </div>
+        </div>
+
+</section>
+
+
+<!-- КОНТАКТЫ -->
+
+<section class="contact" id="contact">
+
+    <h2 class="title">
+        СВЯЖИСЬ <span>С НАМИ</span>
+    </h2>
+
+    <p>
+        Есть вопросы? Напиши нам!
+    </p>
+
+
+    <div class="socials">
+
+        <!-- Telegram -->
+
+        <a href="https://t.me/a117au"
+           target="_blank"
+           class="social telegram">
+
+            <i class="fa-brands fa-telegram"></i>
+
+            <span>Telegram</span>
+
+        </a>
+
+
+        <!-- Instagram -->
+
+        <a href="https://instagram.com/abduholik_177"
+           target="_blank"
+           class="social instagram">
+
+            <i class="fa-brands fa-instagram"></i>
+
+            <span>Instagram</span>
+
+        </a>
+
+
+        <!-- WhatsApp -->
+
+        <a href="https://wa.me/998902076979"
+           target="_blank"
+           class="social whatsapp">
+
+            <i class="fa-brands fa-whatsapp"></i>
+
+            <span>WhatsApp</span>
+
+        </a>
+
+    </div>
+
+
+    <button class="btn"
+            onclick="openForm()">
+
+        ПОЛУЧИТЬ АБОНЕМЕНТ
+
+    </button>
+
+</section>
+
+
+<footer>
+
+    © 2026 IRON GYM.
+    Все права защищены.
+
+</footer>
+
+
+
+<!-- ФОРМА -->
+
+<div class="modal"
+     id="formModal">
+
+
+    <div class="form-box">
+
+
+        <button class="close"
+                onclick="closeForm()">
+
+            ×
+
+        </button>
+
+
+        <h2>
+            Получить абонемент
+        </h2>
+
+        <p>
+            Заполни форму и мы свяжемся с тобой.
+        </p>
+
+
+        <form onsubmit="sendForm(event)">
+
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Ваше имя"
+                required
+            >
+
+
+            <input
+                type="tel"
+                id="phone"
+                placeholder="Номер телефона"
+                required
+            >
+
+
+            <select id="plan">
+
+                <option value="START">
+                    START — 199 000 сум
+                </option>
+
+                <option value="PRO">
+                    PRO — 299 000 сум
+                </option>
+
+                <option value="PREMIUM">
+                    PREMIUM — 499 000 сум
+                </option>
+
+            </select>
+
+
+            <button
+                type="submit"
+                class="btn form-btn">
+
+                ОТПРАВИТЬ ЗАЯВКУ
+
+            </button>
+
+
+        </form>
+
+    </div>
+
+</div>
+
+
+<script>
+
+
+function openForm(plan) {
+
+    document.getElementById("formModal")
+        .style.display = "flex";
+
+
+    if (plan) {
+
+        document.getElementById("plan")
+            .value = plan;
+
+    }
+
+}
+
+
+function closeForm() {
+
+    document.getElementById("formModal")
+        .style.display = "none";
+
+}
+
+
+function sendForm(event) {
+
+    event.preventDefault();
+
+
+    let name =
+        document.getElementById("name").value;
+
+
+    let phone =
+        document.getElementById("phone").value;
+
+
+    let plan =
+        document.getElementById("plan").value;
+
+
+    alert(
+        "Спасибо, " + name +
+        "! Заявка на тариф " +
+        plan +
+        " отправлена."
+    );
+
+
+    closeForm();
+
+}
+
+
+window.onclick = function(event) {
+
+    let modal =
+        document.getElementById("formModal");
+
+
+    if (event.target === modal) {
+
+        closeForm();
+
+    }
+
+};
+
+
+</script>
+
+
+</body>
+</html>

@@ -1,0 +1,362 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+body {
+    background: #0b0b0b;
+    color: white;
+}
+
+
+/* HEADER */
+
+header {
+    padding: 20px 8%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: #111;
+
+    position: sticky;
+    top: 0;
+
+    z-index: 100;
+}
+
+
+.logo {
+    font-size: 26px;
+    font-weight: 900;
+    color: #ff3b30;
+}
+
+
+nav a {
+    color: white;
+    text-decoration: none;
+
+    margin-left: 25px;
+
+    transition: 0.3s;
+}
+
+
+nav a:hover {
+    color: #ff3b30;
+}
+
+
+/* HERO */
+
+.hero {
+    min-height: 600px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 50px 20px;
+
+    background:
+        linear-gradient(
+            rgba(0,0,0,.65),
+            rgba(0,0,0,.8)
+        ),
+        url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1600&q=80")
+        center/cover;
+}
+
+
+.hero h1 {
+    font-size: clamp(45px, 8vw, 85px);
+
+    text-transform: uppercase;
+
+    margin-bottom: 20px;
+}
+
+
+.hero h1 span {
+    color: #ff3b30;
+}
+
+
+.hero p {
+    font-size: 20px;
+
+    color: #ddd;
+
+    margin-bottom: 35px;
+}
+
+
+/* BUTTON */
+
+.btn {
+    display: inline-block;
+
+    padding: 16px 35px;
+
+    background: #ff3b30;
+
+    color: white;
+
+    text-decoration: none;
+
+    border: none;
+
+    border-radius: 8px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: .3s;
+}
+
+
+.btn:hover {
+    background: #ff625a;
+
+    transform: translateY(-3px);
+}
+
+
+/* SECTIONS */
+
+section {
+    padding: 80px 8%;
+}
+
+
+.title {
+    text-align: center;
+
+    font-size: 40px;
+
+    margin-bottom: 50px;
+}
+
+
+.title span {
+    color: #ff3b30;
+}
+
+
+/* PLANS */
+
+.plans {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+
+.card {
+    background: #161616;
+
+    padding: 35px;
+
+    border-radius: 15px;
+
+    text-align: center;
+
+    border: 1px solid #292929;
+
+    transition: .3s;
+}
+
+
+.card:hover {
+    transform: translateY(-10px);
+
+    border-color: #ff3b30;
+}
+
+
+.card.popular {
+    border: 2px solid #ff3b30;
+
+    position: relative;
+}
+
+
+.popular::before {
+    content: "ПОПУЛЯРНЫЙ";
+
+    position: absolute;
+
+    top: -15px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    background: #ff3b30;
+
+    padding: 7px 18px;
+
+    border-radius: 20px;
+
+    font-size: 12px;
+
+    font-weight: bold;
+}
+
+
+.card h3 {
+    font-size: 27px;
+
+    margin-bottom: 20px;
+}
+
+
+.price {
+    font-size: 42px;
+
+    font-weight: bold;
+
+    margin-bottom: 25px;
+
+    color: #ff3b30;
+}
+
+
+.price small {
+    font-size: 15px;
+
+    color: #aaa;
+}
+
+
+.card ul {
+    list-style: none;
+
+    margin-bottom: 30px;
+}
+
+
+.card li {
+    padding: 10px;
+
+    color: #ccc;
+}
+
+
+/* ADVANTAGES */
+
+.advantages {
+    background: #111;
+}
+
+
+.adv-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 20px;
+
+    text-align: center;
+}
+
+
+.adv {
+    background: #181818;
+
+    padding: 30px 15px;
+
+    border-radius: 12px;
+}
+
+
+.adv .icon {
+    font-size: 40px;
+
+    margin-bottom: 15px;
+}
+
+
+.adv h3 {
+    margin-bottom: 10px;
+}
+
+
+.adv p {
+    color: #aaa;
+}
+
+
+/* CONTACT */
+
+.contact {
+    text-align: center;
+}
+
+
+.contact p {
+    color: #aaa;
+
+    margin-bottom: 25px;
+
+    font-size: 18px;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #050505;
+
+    padding: 25px;
+
+    text-align: center;
+
+    color: #777;
+}
+
+
+/* ADAPTATION */
+
+@media (max-width: 900px) {
+
+    .plans {
+        grid-template-columns: 1fr;
+    }
+
+
+    .adv-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+
+    nav {
+        display: none;
+    }
+
+}
+
+
+@media (max-width: 500px) {
+
+    .adv-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+}
